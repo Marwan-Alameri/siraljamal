@@ -11,7 +11,7 @@ import { productBaseYer } from '@/lib/product-rules';
 
 export const Route = createFileRoute('/saudi-riyal')({
   staticData: { sitemap: false },
-  head: () => ({ meta: [{ title: 'الريال السعودي | إدارة محلات صلاح السقاري' }, { name: 'description', content: 'إدارة التسعير السعودي وسعر الصرف لمنتجات الجملة في محلات صلاح السقاري.' }, { property: 'og:title', content: 'الريال السعودي | محلات صلاح السقاري' }, { property: 'og:description', content: 'إعدادات البيع والتسعير السعودي الخاصة بمالك المتجر.' }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary' }, { name: 'robots', content: 'noindex,nofollow' }] }),
+  head: () => ({ meta: [{ title: 'الريال السعودي | إدارة متجر اسرار الجمال' }, { name: 'description', content: 'إدارة التسعير السعودي وسعر الصرف لمنتجات الجملة في متجر اسرار الجمال.' }, { property: 'og:title', content: 'الريال السعودي | متجر اسرار الجمال' }, { property: 'og:description', content: 'إعدادات البيع والتسعير السعودي الخاصة بمالك المتجر.' }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary' }, { name: 'robots', content: 'noindex,nofollow' }] }),
   component: SaudiRiyalPage,
 });
 function SaudiRiyalPage() {

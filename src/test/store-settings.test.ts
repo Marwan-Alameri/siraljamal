@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { SETTINGS_DEFAULTS, resolveSettings, validateSettings, formatStoreAmount, canManageSettings, PUBLIC_SETTING_KEYS, storeThemeVariables } from '@/lib/store-settings';
 describe('white label store settings', () => {
-  it('preserves the store identity',()=>expect(SETTINGS_DEFAULTS.store_name_ar).toBe('محلات صلاح السقاري'));
+  it('preserves the store identity',()=>expect(SETTINGS_DEFAULTS.store_name_ar).toBe('متجر اسرار الجمال'));
   it('preserves the invoice prefix',()=>expect(SETTINGS_DEFAULTS.invoice_prefix).toBe('S_ALS-'));
   it('preserves the rate',()=>expect(SETTINGS_DEFAULTS.exchange_rate).toBe('535'));
   it('defaults the primary color to navy',()=>expect(SETTINGS_DEFAULTS.primary_color).toBe('#002F69'));

@@ -8,7 +8,7 @@ import { ReceiptGuide } from './ReceiptGuide';
 import { BankReceiptGuide } from './BankReceiptGuide';
 
 export const FIRST_VISIT_KEY = `${STORE.slug}:first-visit-guide:v1`;
-const supportUrl = 'https://wa.me/967734370578?text='+encodeURIComponent('مرحباً تكسيب، أحتاج مساعدة في الطلب من محلات صلاح السقاري');
+const supportUrl = 'https://wa.me/967734370578?text='+encodeURIComponent('مرحباً تكسيب، أحتاج مساعدة في الطلب من متجر اسرار الجمال');
 export function FirstVisitGuide({onLogin,reopenSignal=0}:{onLogin:()=>void;reopenSignal?:number}) {
   const settings = useStoreSettings();
   const [open,setOpen] = useState(false);

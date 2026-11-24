@@ -1,7 +1,7 @@
 import storeLogo from "@/assets/salah-store-logo.png.asset.json";
 export const STORE = {
-  name: 'محلات صلاح السقاري',
-  nameEn: 'Salah Al-Saqqari Stores',
+  name: 'متجر اسرار الجمال',
+  nameEn: 'Asrar Al-Jamal Store',
   city: 'تعز',
   currency: 'YER',
   invoicePrefix: 'S_ALS-',

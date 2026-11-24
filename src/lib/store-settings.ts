@@ -47,7 +47,7 @@ export const SETTINGS_DEFAULTS: Record<SettingKey, string> = {
   accept_yer_for_sar_enabled:'true', accept_sar_for_yer_enabled:'false',
   ...COMMISSION_DEFAULTS,
   wholesale_enabled: 'false', retail_enabled: 'true', sar_sales_enabled: 'false', sar_show_yer: 'true',
-  store_name_ar: STORE.name, store_name_en: STORE.nameEn, store_description: 'تسوق من محلات صلاح السقاري في تعز مع توصيل مجاني.',
+  store_name_ar: STORE.name, store_name_en: STORE.nameEn, store_description: 'تسوق من متجر اسرار الجمال مع توصيل مجاني.',
   logo_url: STORE.logo, site_url: STORE.siteUrl, invoice_prefix: STORE.invoicePrefix, reservation_minutes: '30',
   guide_images: JSON.stringify([guide1.url, guide2.url, guide3.url, guide4.url]), banner_url: '',
   welcome_note: 'يا هلا فيك! مقاضيك لباب بيتك', support_note: 'بدعم وتشغيل منصة تكسيب للحلول الرقمية',
