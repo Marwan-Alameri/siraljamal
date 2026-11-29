@@ -22,16 +22,16 @@ export function StoreSettingsProvider({ children }: { children: ReactNode }) {
     }
   }, [settings.primary_color, settings.secondary_color, settings.accent_color, settings.font_family]);
   useEffect(() => {
-    for (const rel of ['icon', 'apple-touch-icon']) {
+    for (const [rel, href] of [['icon', '/favicon.png'], ['apple-touch-icon', '/apple-touch-icon.png']] as const) {
       let link = document.head.querySelector<HTMLLinkElement>(`link[rel="${rel}"]`);
       if (!link) {
         link = document.createElement('link');
         link.rel = rel;
         document.head.appendChild(link);
       }
-      link.href = settings.logo_url;
+      link.href = href;
     }
-  }, [settings.logo_url]);
+  }, []);
   return <StoreSettingsContext.Provider value={settings}>{children}</StoreSettingsContext.Provider>;
 }
 export const useStoreSettings = () => useContext(StoreSettingsContext);

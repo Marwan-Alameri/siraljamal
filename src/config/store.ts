@@ -1,4 +1,3 @@
-import storeLogo from "@/assets/salah-store-logo.png.asset.json";
 export const STORE = {
   name: 'متجر اسرار الجمال',
   nameEn: 'Asrar Al-Jamal Store',
@@ -8,6 +7,6 @@ export const STORE = {
   slug: 's_als',
   siteUrl: 'https://salahalsaqqari.lovable.app',
   supportWhatsApp: '967734370578', // رقم دعم تكسيب (يبقى كما هو)
-  logo: storeLogo.url,
+  logo: '/logo.png',
  // مرجع الشعار المركزي
 } as const;

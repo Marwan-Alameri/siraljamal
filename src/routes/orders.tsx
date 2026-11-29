@@ -219,7 +219,7 @@ function OrdersPage() {
           const payment=legacyPaymentContext(order);
           return (
             <div key={order.id} data-order={order.id} className="print-invoice bg-card rounded-2xl border border-border shadow-sm p-4 space-y-3 text-xs">
-              <div className="flex items-center gap-3"><img src={orderSettings.logo_url} alt="شعار المتجر" className="size-10 object-contain"/><strong>{orderSettings.store_name_ar}</strong><Button variant="outline" size="icon" className="print-hide ms-auto" aria-label="طباعة الفاتورة" title="طباعة الفاتورة" onClick={()=>{document.querySelectorAll('.print-invoice').forEach(el=>el.classList.toggle('print-hide',el.getAttribute('data-order')!==order.id));window.print();document.querySelectorAll('.print-invoice').forEach(el=>el.classList.remove('print-hide'));}}><Printer className="size-4"/></Button></div>
+              <div className="flex items-center gap-3"><img src={STORE.logo} alt="شعار المتجر" className="size-10 object-contain"/><strong>{orderSettings.store_name_ar}</strong><Button variant="outline" size="icon" className="print-hide ms-auto" aria-label="طباعة الفاتورة" title="طباعة الفاتورة" onClick={()=>{document.querySelectorAll('.print-invoice').forEach(el=>el.classList.toggle('print-hide',el.getAttribute('data-order')!==order.id));window.print();document.querySelectorAll('.print-invoice').forEach(el=>el.classList.remove('print-hide'));}}><Printer className="size-4"/></Button></div>
               <div className="flex items-center justify-between">
                 <span className="font-black text-foreground">{order.invoice_number}</span>
                 <span className={`text-[10px] font-bold px-2 py-1 rounded-full ${status.color}`}>{status.label}</span>

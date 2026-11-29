@@ -486,6 +486,7 @@ export default function StoreApp() {
 
       {/* التذييل */}
       <footer className="max-w-md mx-auto md:max-w-6xl px-3 mt-8 text-center">
+        <img src={settings.logo_url || STORE.logo} onError={e=>{if(e.currentTarget.getAttribute("src")!==STORE.logo)e.currentTarget.src=STORE.logo;}} alt={`شعار ${settings.store_name_ar}`} className="mx-auto mb-3 h-14 w-36 object-contain" />
         <p className="text-[10px] text-muted-foreground">{settings.support_note}</p>
         <p className="text-[10px] text-muted-foreground">الدعم الفني: دعم منصة تكسيب للحلول الرقمية</p>
         <a href="https://wa.me/967734370578?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A5%D8%A8%D9%84%D8%A7%D8%BA%20%D8%B9%D9%86%20%D9%85%D8%B4%D9%83%D9%84%D8%A9" target="_blank" rel="noopener noreferrer" className="inline-block mt-2 mb-20 md:mb-4 px-4 py-2 rounded-full bg-brand-primary text-primary-foreground text-xs font-bold">التواصل مع شركة تكسيب للإبلاغ عن أي مشكلة</a>
